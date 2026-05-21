@@ -22,11 +22,18 @@ public class Main {
 				v.listarFilmes();
 
 			} else if (opcao == 2) {
-				System.out.println("Título: ");
-				String titulo = sc.nextLine();
-				Filme f = new Filme(titulo);
-				v.adicionarFilme(f);
-
+    			System.out.println("Título: ");
+    			String titulo = sc.nextLine();
+    
+    			// TODO: Pede o ano ao utilizador (lê com sc.nextInt())
+    			// int ano = sc.nextInt();
+    
+    			// NOTA: Limpa o buffer depois de leres o ano para evitar loops no menu
+    			sc.nextLine(); 
+    
+    			// TODO: Atualiza o construtor para passar também o ano
+    			Filme f = new Filme(titulo); 
+    			v.adicionarFilme(f);
 			} else if (opcao == 3) {
 				// testar primeiro se há filmes para apagar
 				if (1 == 1) { // sustituir
