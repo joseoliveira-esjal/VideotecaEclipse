@@ -62,11 +62,33 @@ Opcao: 1
 
 ---
 
-## Critérios de avaliação
+## Questionário Teórico-Prático
 
-- Atributo `ano` corretamente declarado, inicializado e acessível
-- Construtor e setter da classe `Filme` atualizados
-- `toString()` apresenta título e ano
-- `listarFilmes()` trata corretamente a lista vazia
-- `adicionarFilme()` e `apagarFilme()` funcionam corretamente
-- Menu funciona de ponta a ponta sem erros
+Após concluíres e submeteres o código no GitHub, deves aceder ao **Moodle da disciplina** para realizar o questionário de avaliação deste trabalho.
+
+- **Onde:** No Moodle, na secção do projeto atual.
+- **Formato:** 7 perguntas de escolha múltipla e 2 perguntas de desenvolvimento.
+- **Conteúdo:** Lógica do `ArrayList`, manipulação do `Scanner`, interação entre classes (POO) e ciclo de vida dos objetos.
+
+> **Nota:** O questionário serve para validar que compreendes a lógica por trás do código que implementaste. Não te esqueças de o submeter dentro do prazo limite da atividade!
+
+## Critérios de avaliação e Ponderação
+
+A nota final deste trabalho será calculada com base na seguinte distribuição:
+
+| Componente | Elemento Avaliado | Peso |
+| :--- | :--- | :--- |
+| **Prática (GitHub)** | Implementação correta do código em Java | **60%** |
+| **Teórica (Moodle)** | Questionário de escolha múltipla e desenvolvimento | **40%** |
+
+### Parâmetros de Avaliação do Código (60%):
+- Atributo `ano` corretamente declarado, inicializado e acessível.
+- Construtor e setter da classe `Filme` devidamente atualizados.
+- Método `toString()` a apresentar o título e o ano do filme formatados.
+- Método `listarFilmes()` a tratar corretamente o caso da lista vazia.
+- Métodos `adicionarFilme()` e `apagarFilme()` funcionam sem erros no ArrayList.
+- Menu na classe `Main` funcional de ponta a ponta (sem crashar ao ler inteiros/strings).
+
+### Parâmetros do Questionário Moodle (40%):
+- Resolução das 7 perguntas de escolha múltipla (correção automática).
+- Resposta detalhada às 2 perguntas de desenvolvimento, demonstrando clareza na explicação do uso do `ArrayList` e do fluxo de dados em Programação Orientada a Objetos.
